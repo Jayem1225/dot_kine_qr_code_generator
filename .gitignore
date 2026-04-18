@@ -1,2 +1,4 @@
 .vscode
 *venv/
+qr_codes/*
+!qr_codes/.gitkeep
